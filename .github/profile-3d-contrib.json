@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-celestial.svg",
+  "backgroundColor": "#0A0B12",
+  "foregroundColor": "#ECEEF5",
+  "strongColor": "#FFD27A",
+  "weakColor": "#6F7BA3",
+  "radarColor": "#5AA6FF",
+  "growingAnimation": true,
+  "contribColors": ["#1B2035", "#2A1459", "#3F3A9E", "#5AA6FF", "#FFD27A"]
+}
