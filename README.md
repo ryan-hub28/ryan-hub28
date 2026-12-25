@@ -99,7 +99,7 @@ Open to **remote** roles in applied AI and platform engineering.
 </p>
 
 <p align="center">
-  <sub>Work projects are described in general terms for confidentiality · Open source: <a href="https://github.com/ryanshevlin-hub/genAI-agents">genAI-agents</a> · <a href="https://github.com/ryanshevlin-hub/GeminiAI-App-Text-To-Data">GeminiAI-App-Text-To-Data</a> · <a href="https://ryan-shevlin.vercel.app/projects">All projects →</a></sub>
+  <sub>Work projects are described in general terms for confidentiality · Open source: <a href="https://github.com/ryan-hub28/genAI-agents">genAI-agents</a> · <a href="https://github.com/ryan-hub28/GeminiAI-App-Text-To-Data">GeminiAI-App-Text-To-Data</a> · <a href="https://ryan-shevlin.vercel.app/projects">All projects →</a></sub>
 </p>
 
 <br>
@@ -143,7 +143,7 @@ Open to **remote** roles in applied AI and platform engineering.
 </picture>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ryanshevlin-hub/ryanshevlin-hub/output/profile-celestial.svg" width="100%" alt="3D contribution calendar with a contribution radar and language breakdown">
+  <img src="https://raw.githubusercontent.com/ryan-hub28/ryan-hub28/output/profile-celestial.svg" width="100%" alt="3D contribution calendar with a contribution radar and language breakdown">
 </p>
 
 <br>
