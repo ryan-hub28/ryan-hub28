@@ -13,11 +13,12 @@
 </picture>
 
 <p>
-  <a href="https://ryan-shevlin.vercel.app"><img src="./assets/chips/portfolio.svg" height="44" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ryan-shevlin"><img src="./assets/chips/linkedin.svg" height="44" alt="LinkedIn"></a>
-  <a href="mailto:r.shevlin.pro@gmail.com"><img src="./assets/chips/email.svg" height="44" alt="Email"></a>
-  <a href="https://ryan-shevlin.vercel.app/Ryan_Shevlin_Senior_Software_Engineer.pdf"><img src="./assets/chips/resume.svg" height="44" alt="Résumé (PDF)"></a>
-  <a href="https://ryan-shevlin.vercel.app/?play"><img src="./assets/chips/starhop.svg" height="44" alt="Play STARHOP"></a>
+  <a href="https://ryan-shevlin.vercel.app"><img src="./assets/chips/portfolio.svg" height="42" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ryan-shevlin"><img src="./assets/chips/linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="mailto:r.shevlin.pro@gmail.com"><img src="./assets/chips/email.svg" height="42" alt="Email"></a>
+  <a href="https://ryan-shevlin.vercel.app/contact"><img src="./assets/chips/phone.svg" height="42" alt="Phone: +1 (412) 674-2499"></a>
+  <a href="https://ryan-shevlin.vercel.app/Ryan_Shevlin_Senior_Software_Engineer.pdf"><img src="./assets/chips/resume.svg" height="42" alt="Résumé (PDF)"></a>
+  <a href="https://ryan-shevlin.vercel.app/?play"><img src="./assets/chips/starhop.svg" height="42" alt="Play STARHOP"></a>
 </p>
 
 </div>
@@ -42,7 +43,7 @@ I build **LLM-powered tools, backend services and real-time systems**, from help
 
 **Before code** · Four years as a U.S. Navy aviation mechanic.
 
-Open to **remote** roles in applied AI and platform engineering.
+Open to **remote** roles in applied AI and platform engineering. Reach me at r.shevlin.pro@gmail.com or +1 (412) 674-2499.
 
 <br clear="right">
 
